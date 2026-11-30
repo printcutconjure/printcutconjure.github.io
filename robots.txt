@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /get/
+Disallow: /files/
+
+Sitemap: https://printcutconjure.com/sitemap.xml
