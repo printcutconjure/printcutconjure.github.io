@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Peacock Themed Planner (Digital Download) — PrintCutConjure</title>
+<link rel="icon" href="../icon.jpg">
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: Verdana, Geneva, sans-serif; background: #0a1128; color: #dfe6f2; line-height: 1.55; }
+a { color: #aebadd; }
+header.hero { text-align: center; background: #0a1128; }
+header.hero img.cover { width: 100%; max-height: 420px; object-fit: cover; display: block; }
+.brand { padding: 26px 16px 6px; }
+.brand img.icon { width: 110px; height: 110px; border-radius: 50%; border: 2px solid #c0c6d4; }
+.brand h1.sig { margin-bottom: 0; font-weight: normal; }
+.brand .sig { font-family: 'Great Vibes', cursive; font-size: 3rem; color: #e8ecf5; margin-top: 8px; }
+.brand .tag { color: #aebadd; letter-spacing: 2px; font-size: .85rem; text-transform: uppercase; }
+nav { position: sticky; top: 0; background: rgba(10,17,40,.97); padding: 10px 8px; text-align: center; border-bottom: 1px solid #2a3555; z-index: 50; }
+.menu-wrap { position: relative; display: inline-block; width: min(92vw, 420px); }
+.menu-btn { width: 100%; background: #c0c6d4; color: #0a1128; border: none; padding: 13px 18px; border-radius: 24px; font-family: Verdana, Geneva, sans-serif; font-size: 1rem; font-weight: bold; cursor: pointer; }
+.menu-btn:hover { background: #fff; }
+.menu { display: none; position: absolute; left: 0; right: 0; top: calc(100% + 8px); background: #111a38; border: 1px solid #2a3555; border-radius: 14px; overflow: hidden; text-align: left; box-shadow: 0 14px 34px rgba(0,0,0,.5); max-height: 70vh; overflow-y: auto; }
+.menu.open { display: block; }
+.menu a { display: block; padding: 13px 18px; text-decoration: none; font-size: .95rem; color: #dfe6f2; border-bottom: 1px solid #1c2749; }
+.menu a:last-child { border-bottom: none; }
+.menu a:hover { background: #1a2650; color: #fff; }
+.sale { background: linear-gradient(90deg,#16224d,#24366e,#16224d); text-align: center; padding: 14px 10px; color: #f2f4fa; }
+.sale b { color: #ffd9ec; }
+main { max-width: 1180px; margin: 0 auto; padding: 10px 16px 40px; }
+section { padding-top: 34px; }
+h2 { color: #e8ecf5; font-size: 1.5rem; border-bottom: 2px solid #2a3555; padding-bottom: 8px; margin-bottom: 18px; letter-spacing: 1px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill,minmax(230px,1fr)); gap: 18px; }
+.card { background: #111a38; border: 1px solid #2a3555; border-radius: 14px; overflow: hidden; }
+.card img { width: 100%; height: 210px; object-fit: cover; display: block; }
+.card-body { padding: 12px 14px 14px; }
+.card-title { font-size: .86rem; min-height: 3.2em; color: #eef1f8; }
+.row { display: flex; justify-content: space-between; align-items: center; margin-top: 8px; }
+.price { color: #ffd9ec; font-weight: bold; }
+.buy { background: #c0c6d4; color: #0a1128; text-decoration: none; padding: 7px 14px; border-radius: 20px; font-size: .82rem; font-weight: bold; }
+.buy:hover { background: #fff; }
+.buy.soon { background: transparent; border: 1px solid #2a3555; color: #8fa0c4; font-weight: normal; }
+.about, .join { background: #111a38; border: 1px solid #2a3555; border-radius: 14px; padding: 22px; margin-top: 38px; text-align: center; }
+.about .sig { font-family: 'Great Vibes', cursive; font-size: 2.2rem; color: #e8ecf5; }
+.join a.btn, .socials a { display: inline-block; margin: 6px; background: #c0c6d4; color: #0a1128; padding: 10px 18px; border-radius: 22px; text-decoration: none; font-weight: bold; font-size: .9rem; }
+footer { text-align: center; color: #8fa0c4; font-size: .8rem; padding: 26px 10px 34px; border-top: 1px solid #2a3555; margin-top: 40px; }
+@media (max-width: 640px) {
+.grid { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+.card img { height: 128px; }
+.card-body { padding: 9px 10px 11px; }
+.card-title { font-size: .76rem; min-height: 3.4em; }
+.price { font-size: .85rem; }
+.buy { padding: 7px 10px; font-size: .76rem; }
+.brand .sig { font-size: 2.1rem; }
+.brand img.icon { width: 84px; height: 84px; }
+.brand .tag { font-size: .7rem; letter-spacing: 1px; }
+header.hero img.cover { max-height: 220px; }
+h2 { font-size: 1.15rem; }
+main { padding: 6px 10px 30px; }
+section { padding-top: 24px; }
+.sale { font-size: .85rem; }
+.about, .join { padding: 16px 12px; }
+}
+
+.card-title a { color: inherit; text-decoration: none; }
+.card a { text-decoration: none; }
+
+.product-wrap { max-width: 860px; margin: 0 auto; padding: 24px 18px 60px; }
+.product-wrap img.hero { width: 100%; max-width: 640px; display: block; margin: 18px auto; border-radius: 14px; }
+.product-wrap h1 { font-size: 1.5rem; line-height: 1.35; text-align: center; }
+.product-price { text-align: center; font-size: 1.4rem; margin: 12px 0; }
+.product-buy { text-align: center; margin: 18px 0 28px; }
+.product-buy .buy { font-size: 1.05rem; padding: 12px 34px; }
+.desc p { margin: 0 0 12px; }
+.backlink { display: inline-block; margin: 10px 0; color: #9fc3ff; }
+</style>
+</head>
+<body>
+<div class="product-wrap">
+<a class="backlink" href="../index.html">&larr; Back to shop</a>
+<h1>Peacock Themed Planner (Digital Download)</h1>
+<img class="hero" src="../images/peacock-themed-planner-digital-download.jpg" alt="Peacock Themed Planner (Digital Download)">
+<div class="product-price">$14.99</div>
+<div class="product-buy"><a class="buy" href="https://buy.stripe.com/9B66oG82T5DxeO77a52go1K">Buy Now</a></div>
+<div class="desc">
+<p>A complete 15-page peacock planner in teal, emerald, royal blue, and gold, with fancy fonts, a gold stripe in every header, and a decorative border on every page.</p>
+<p>Print it at home as many times as you like — print the daily, weekly, and mood pages over and over.</p>
+<p>WHAT&#x27;S INSIDE (15 pages):<br>1. Cover — peacock bird, peacock feathers, gold frame, teal watercolor<br>2. Inside This Planner — what&#x27;s in it and how to use it<br>3. Monthly Calendar — plan your month at a glance, plus This Month&#x27;s Intentions<br>4. Weekly Planner — Monday to Sunday, plus Weekly Intention<br>5. Daily Planner — Today&#x27;s Intention, To Do, Meals, Bright Moment, Notes<br>6. Medication Tracker — Medication, Dose, Morning / Noon / Evening check-off, Refills, Symptoms / How I Feel<br>7. Mood Tracker — Day, Mood, Color, Notes, with rainbow dots<br>8. Meal Planner — Breakfast, Lunch, Dinner, Market List, Notes<br>9. Intention Setting — My Intention, Why It Matters, Steps I Will Take, How I Will Know It Worked<br>10. Gratitude — Today I Am Thankful For, Three Good Things, Notes<br>11. Habit Tracker — 31-day check-off grid, Notes<br>12. Budget Tracker — Item, Budget, Spent, Remaining, Notes<br>13. Notes<br>14. Notes<br>15. Notes</p>
+<p>WHAT YOU GET (instant download):<br>- 1 x full planner PDF, 15 pages (US Letter, print at home)<br>- Preview images on this listing (cover, monthly, daily, medication tracker, mood tracker) — see the pages before you buy; your download is the clean PDF only</p>
+<p>Print on regular paper or cardstock. Colors may vary slightly by printer.</p>
+<p>This is a DIGITAL download — no physical item will be shipped. For personal use only — please do not resell or share the files.</p>
+</div>
+<a class="backlink" href="../index.html">&larr; Back to shop</a>
+</div>
+</body>
+</html>

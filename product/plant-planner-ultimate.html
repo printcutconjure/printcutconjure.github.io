@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ultimate Plant Planner for iPad | 58 Pages | Plant Care Log, Collection Tracker, Propagation &amp; Watering Logs | GoodNotes Planner — PrintCutConjure</title>
+<link rel="icon" href="../icon.jpg">
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: Verdana, Geneva, sans-serif; background: #0a1128; color: #dfe6f2; line-height: 1.55; }
+a { color: #aebadd; }
+header.hero { text-align: center; background: #0a1128; }
+header.hero img.cover { width: 100%; max-height: 420px; object-fit: cover; display: block; }
+.brand { padding: 26px 16px 6px; }
+.brand img.icon { width: 110px; height: 110px; border-radius: 50%; border: 2px solid #c0c6d4; }
+.brand h1.sig { margin-bottom: 0; font-weight: normal; }
+.brand .sig { font-family: 'Great Vibes', cursive; font-size: 3rem; color: #e8ecf5; margin-top: 8px; }
+.brand .tag { color: #aebadd; letter-spacing: 2px; font-size: .85rem; text-transform: uppercase; }
+nav { position: sticky; top: 0; background: rgba(10,17,40,.97); padding: 10px 8px; text-align: center; border-bottom: 1px solid #2a3555; z-index: 50; }
+.menu-wrap { position: relative; display: inline-block; width: min(92vw, 420px); }
+.menu-btn { width: 100%; background: #c0c6d4; color: #0a1128; border: none; padding: 13px 18px; border-radius: 24px; font-family: Verdana, Geneva, sans-serif; font-size: 1rem; font-weight: bold; cursor: pointer; }
+.menu-btn:hover { background: #fff; }
+.menu { display: none; position: absolute; left: 0; right: 0; top: calc(100% + 8px); background: #111a38; border: 1px solid #2a3555; border-radius: 14px; overflow: hidden; text-align: left; box-shadow: 0 14px 34px rgba(0,0,0,.5); max-height: 70vh; overflow-y: auto; }
+.menu.open { display: block; }
+.menu a { display: block; padding: 13px 18px; text-decoration: none; font-size: .95rem; color: #dfe6f2; border-bottom: 1px solid #1c2749; }
+.menu a:last-child { border-bottom: none; }
+.menu a:hover { background: #1a2650; color: #fff; }
+.sale { background: linear-gradient(90deg,#16224d,#24366e,#16224d); text-align: center; padding: 14px 10px; color: #f2f4fa; }
+.sale b { color: #ffd9ec; }
+main { max-width: 1180px; margin: 0 auto; padding: 10px 16px 40px; }
+section { padding-top: 34px; }
+h2 { color: #e8ecf5; font-size: 1.5rem; border-bottom: 2px solid #2a3555; padding-bottom: 8px; margin-bottom: 18px; letter-spacing: 1px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill,minmax(230px,1fr)); gap: 18px; }
+.card { background: #111a38; border: 1px solid #2a3555; border-radius: 14px; overflow: hidden; }
+.card img { width: 100%; height: 210px; object-fit: cover; display: block; }
+.card-body { padding: 12px 14px 14px; }
+.card-title { font-size: .86rem; min-height: 3.2em; color: #eef1f8; }
+.row { display: flex; justify-content: space-between; align-items: center; margin-top: 8px; }
+.price { color: #ffd9ec; font-weight: bold; }
+.buy { background: #c0c6d4; color: #0a1128; text-decoration: none; padding: 7px 14px; border-radius: 20px; font-size: .82rem; font-weight: bold; }
+.buy:hover { background: #fff; }
+.buy.soon { background: transparent; border: 1px solid #2a3555; color: #8fa0c4; font-weight: normal; }
+.about, .join { background: #111a38; border: 1px solid #2a3555; border-radius: 14px; padding: 22px; margin-top: 38px; text-align: center; }
+.about .sig { font-family: 'Great Vibes', cursive; font-size: 2.2rem; color: #e8ecf5; }
+.join a.btn, .socials a { display: inline-block; margin: 6px; background: #c0c6d4; color: #0a1128; padding: 10px 18px; border-radius: 22px; text-decoration: none; font-weight: bold; font-size: .9rem; }
+footer { text-align: center; color: #8fa0c4; font-size: .8rem; padding: 26px 10px 34px; border-top: 1px solid #2a3555; margin-top: 40px; }
+@media (max-width: 640px) {
+.grid { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+.card img { height: 128px; }
+.card-body { padding: 9px 10px 11px; }
+.card-title { font-size: .76rem; min-height: 3.4em; }
+.price { font-size: .85rem; }
+.buy { padding: 7px 10px; font-size: .76rem; }
+.brand .sig { font-size: 2.1rem; }
+.brand img.icon { width: 84px; height: 84px; }
+.brand .tag { font-size: .7rem; letter-spacing: 1px; }
+header.hero img.cover { max-height: 220px; }
+h2 { font-size: 1.15rem; }
+main { padding: 6px 10px 30px; }
+section { padding-top: 24px; }
+.sale { font-size: .85rem; }
+.about, .join { padding: 16px 12px; }
+}
+
+.card-title a { color: inherit; text-decoration: none; }
+.card a { text-decoration: none; }
+
+.product-wrap { max-width: 860px; margin: 0 auto; padding: 24px 18px 60px; }
+.product-wrap img.hero { width: 100%; max-width: 640px; display: block; margin: 18px auto; border-radius: 14px; }
+.product-wrap h1 { font-size: 1.5rem; line-height: 1.35; text-align: center; }
+.product-price { text-align: center; font-size: 1.4rem; margin: 12px 0; }
+.product-buy { text-align: center; margin: 18px 0 28px; }
+.product-buy .buy { font-size: 1.05rem; padding: 12px 34px; }
+.desc p { margin: 0 0 12px; }
+.backlink { display: inline-block; margin: 10px 0; color: #9fc3ff; }
+</style>
+</head>
+<body>
+<div class="product-wrap">
+<a class="backlink" href="../index.html">&larr; Back to shop</a>
+<h1>Ultimate Plant Planner for iPad | 58 Pages | Plant Care Log, Collection Tracker, Propagation &amp; Watering Logs | GoodNotes Planner</h1>
+<img class="hero" src="../images/ultimate-plant-planner-for-ipad-58-pages-plant-care-log-coll.jpg" alt="Ultimate Plant Planner for iPad | 58 Pages | Plant Care Log, Collection Tracker, Propagation &amp; Watering Logs | GoodNotes Planner">
+<div class="product-price">$14.99</div>
+<div class="product-buy"><a class="buy" href="https://buy.stripe.com/9B66oG82T1nh5dx2TP2go0F">Buy Now</a></div>
+<div class="desc">
+<p>THE ULTIMATE PLANT PLANNER FOR SERIOUS COLLECTORS — 58 PAGES! 🌿✨</p>
+<p>Fifty plants? A hundred and fifty? When your collection has its own zip code, sticky notes stop cutting it. This is the complete command center for your collection — every plant indexed, every watering logged, every cutting tracked from snip to roots to its first pot. If you measure your collection in dozens and your wishlist in &quot;grails,&quot; this planner was made for you!</p>
+<p>📱 WRITE RIGHT ON YOUR iPAD<br>Open the PDF in GoodNotes, Notability, Penly, Noteshelf, Samsung Notes or any PDF annotation app and write with your stylus or Apple Pencil. Duplicate any template page in your app for endless fresh copies. Prefer paper? Every page prints beautifully on US Letter too!</p>
+<p>WHAT&#x27;S INSIDE (58 PAGES):<br>🌿 MY COLLECTION — Welcome &amp; collector profile (zone, growing spaces, light sources, goals), 3-page collection index (room for 60 plants!), 8 full plant profile pages with photo boxes, collection value tracker<br>🛒 WISHLIST &amp; SPENDING — The wishlist with priorities &amp; budgets, purchase &amp; spending log with monthly totals, trade/sale/swap log, supply &amp; tool inventory<br>💧 CARE ROUTINES — Weekly watering schedule with tick boxes, watering log, fertilizer schedule &amp; log, light tracker for every window &amp; grow light, humidity &amp; temperature log, my soil mix recipes<br>🌦️ SEASONAL CARE CALENDAR — Year at a glance + all 12 months (undated — use it any year!) with a season focus and task checklist written for every single month<br>🩺 PLANT HEALTH — Health inspection checklist, pest &amp; disease treatment log, new plant quarantine log (collector&#x27;s honour!), repotting log, 2 growth trackers<br>✂️ PROPAGATION STATION — 3 propagation logs (method, medium, roots date, potted-up date), 3 rare plant spotlight pages for your crown jewels<br>🏡 AWAY &amp; REVIEW — Plant sitter instructions (3 growing spaces + house rules), 2 monthly collection check-ins<br>📝 NOTES &amp; SKETCHES — 3 notes pages, 3 dot grid pages for layouts &amp; leaf studies</p>
+<p>📄 DETAILS<br>• 58 pages, instant download PDF<br>• Made for iPad &amp; tablets — also prints on US Letter<br>• Works with GoodNotes, Notability, Penly, Noteshelf, Samsung Notes &amp; more<br>• Print at home as many times as you need for personal use</p>
+<p>This is a DIGITAL product — no physical item will be shipped. Colors may vary slightly by screen/printer. For personal use only; please do not share or resell the file. Questions? Message me anytime — I&#x27;m happy to help! 💚</p>
+<p>Made with love by PrintCutConjure ✨</p>
+<p>plant planner, plant care log, plant tracker, houseplant planner, plant journal, garden planner, plant collection, propagation log, watering schedule, plant care tracker, rare plant log, greenhouse planner, ipad planner, goodnotes planner, digital planner, plant lover gift, plant mom, plant dad, monstera, plant notebook, collection log</p>
+<p>TAGS (each 20 characters or fewer):<br>plant planner (13)<br>plant care log (14)<br>plant tracker (13)<br>houseplant planner (18)<br>plant journal (13)<br>garden planner (14)<br>plant collection (16)<br>propagation log (15)<br>watering tracker (16)<br>ipad planner (12)<br>goodnotes planner (17)<br>digital planner (15)<br>plant lover gift (16)</p>
+<p>MATERIALS:<br>Digital PDF file<br>Tablet or computer<br>Stylus or Apple Pencil (optional)<br>PDF annotation app (optional)<br>Printer and paper (optional)</p>
+</div>
+<a class="backlink" href="../index.html">&larr; Back to shop</a>
+</div>
+</body>
+</html>
