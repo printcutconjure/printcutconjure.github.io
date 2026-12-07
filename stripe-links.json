@@ -2830,5 +2830,21 @@
   "price_id": "price_1UkAJ4AKtEC5s5VgoIjnLsxj",
   "payment_link_id": "plink_1UkAJ9AKtEC5s5Vgx8Q2tGcR",
   "payment_link_url": "https://buy.stripe.com/aFa9ASab1gibfSb6612gp1N"
+ },
+ {
+  "title": "Biblical Bookmarks — Double-Sided Printable Set of 8",
+  "price": 4.99,
+  "product_id": "prod_Vli8gtee4PjInl",
+  "price_id": "price_1UkAihAKtEC5s5VgzF2FcvUI",
+  "payment_link_id": "plink_1UkAikAKtEC5s5Vg5vlUqZjW",
+  "payment_link_url": "https://buy.stripe.com/8x2aEWdndfe75dx6612gp1O"
+ },
+ {
+  "title": "Biblical Mailing Address Labels — Editable Printable Set of 60",
+  "price": 4.99,
+  "product_id": "prod_VliBJhSbUKW7qK",
+  "price_id": "price_1UkAl1AKtEC5s5VgrUZkMe4Q",
+  "payment_link_id": "plink_1UkAl4AKtEC5s5VgArhpeRcN",
+  "payment_link_url": "https://buy.stripe.com/28E00i0Ard5Z35p7a52gp1P"
  }
 ]
