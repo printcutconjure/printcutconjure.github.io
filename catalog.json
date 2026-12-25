@@ -2441,5 +2441,12 @@
   "collection": "Color & Activity Pages",
   "image_src": "/home/hatch/workspace/your_files/savage-coloring-book/listing/listing-preview.jpg",
   "folder": "/home/hatch/workspace/your_files/savage-coloring-book"
+ },
+ {
+  "title": "Whimsical Valentine's Day Coloring Pages",
+  "price": 9.99,
+  "collection": "Color & Activity Pages",
+  "image_src": "/home/hatch/workspace/your_files/valentine-coloring-pages-3-whimsical/listing/listing-preview.jpg",
+  "folder": "/home/hatch/workspace/your_files/valentine-coloring-pages-3-whimsical"
  }
 ]
