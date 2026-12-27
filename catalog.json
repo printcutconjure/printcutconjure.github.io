@@ -2457,7 +2457,7 @@
   "folder": "/home/hatch/workspace/your_files/valentine-address-labels"
  },
  {
-  "title": "Valentine's Day Return Address Labels — Vintage & Candy Sweet",
+  "title": "Valentine's Day Return Address Labels \u2014 Vintage & Candy Sweet",
   "price": 4.99,
   "collection": "Stickers & SVG",
   "image_src": "/home/hatch/workspace/your_files/valentine-address-labels-2/listing/listing-sheet-A.jpg",
@@ -2469,5 +2469,47 @@
   "collection": "Stickers & SVG",
   "image_src": "/home/hatch/workspace/your_files/valentine-address-labels-3-lisafrank/listing/listing-sheet-A.jpg",
   "folder": "/home/hatch/workspace/your_files/valentine-address-labels-3-lisafrank"
+ },
+ {
+  "title": "Valentine Farmhouse Wall Art Set of 6 Printable Prints Red Truck Roses Heart Wreath Milk Can Mason Jars Rustic Decor Digital Download",
+  "price": 9.99,
+  "collection": "Wall Art",
+  "image_src": "/home/hatch/workspace/your_files/valentine-farmhouse-wall-art/listing/listing-01.jpg",
+  "folder": "/home/hatch/workspace/your_files/valentine-farmhouse-wall-art"
+ },
+ {
+  "title": "Vintage Valentine Wall Art Set of 6 Printable Prints Doves Cherubs Heart Box Roses Lace Antique Valentine Decor Digital Download",
+  "price": 9.99,
+  "collection": "Wall Art",
+  "image_src": "/home/hatch/workspace/your_files/vintage-valentine-wall-art/listing/listing-01.jpg",
+  "folder": "/home/hatch/workspace/your_files/vintage-valentine-wall-art"
+ },
+ {
+  "title": "Haint Blue Wall Art Set of 6 Printable Prints Southern Porch and Weeki Wachee Mermaids Florida Springs Digital Download",
+  "price": 9.99,
+  "collection": "Wall Art",
+  "image_src": "/home/hatch/workspace/your_files/haint-blue-weeki-wachee-wall-art/listing/listing-01.jpg",
+  "folder": "/home/hatch/workspace/your_files/haint-blue-weeki-wachee-wall-art"
+ },
+ {
+  "title": "St. Patrick's Day Coloring Pages | 12 Printable Coloring Pages for Kids & Adults | Leprechaun, Pot of Gold, Rainbow, Shamrocks, Celtic Knot Heart, Irish Dancer & Lucky Horseshoe Line Art",
+  "price": 9.99,
+  "collection": "Color & Activity Pages",
+  "image_src": "/home/hatch/workspace/your_files/st-patricks-coloring-pages/listing/listing-preview.jpg",
+  "folder": "/home/hatch/workspace/your_files/st-patricks-coloring-pages"
+ },
+ {
+  "title": "Celtic Witch Coloring Pages | 12 Printable Coloring Pages for Kids & Adults | Celtic Witch, Tree of Life, Cauldron, Stag, Raven, Triple Moon & Knotwork Line Art",
+  "price": 9.99,
+  "collection": "Color & Activity Pages",
+  "image_src": "/home/hatch/workspace/your_files/celtic-witch-coloring-pages/listing/listing-preview.jpg",
+  "folder": "/home/hatch/workspace/your_files/celtic-witch-coloring-pages"
+ },
+ {
+  "title": "Smart-Ass Valentine Cards Printable | 6 Funny Sassy Valentine Day Cards | Snarky Valentines for Adults",
+  "price": 4.99,
+  "collection": "Gift Tags & Cards",
+  "image_src": "/home/hatch/workspace/your_files/smartass-valentine-cards/listing/listing-1.jpg",
+  "folder": "/home/hatch/workspace/your_files/smartass-valentine-cards"
  }
 ]
