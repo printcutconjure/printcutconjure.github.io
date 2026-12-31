@@ -3318,5 +3318,21 @@
   "price_id": "price_1UslONAKtEC5s5Vg8oj15J28",
   "payment_link_id": "plink_1UslOOAKtEC5s5VgySsBSh1r",
   "payment_link_url": "https://buy.stripe.com/6oUbJ096Xc1VfSbgKF2gp3z"
+ },
+ {
+  "title": "Wizard School Digital Planner 2027",
+  "price": 14.99,
+  "product_id": "prod_VubjbjgtUwcj0s",
+  "price_id": "price_1UsmW2AKtEC5s5Vga76ih9mh",
+  "payment_link_id": "plink_1UsmW6AKtEC5s5VgILT0QRLP",
+  "payment_link_url": "https://buy.stripe.com/00wbJ082T2rl35pfGB2gp3A"
+ },
+ {
+  "title": "Wizard School Planner Stickers",
+  "price": 4.99,
+  "product_id": "prod_Vubjl7xiGtd3V8",
+  "price_id": "price_1UsmW6AKtEC5s5VgYnUYFvI4",
+  "payment_link_id": "plink_1UsmW8AKtEC5s5VgKUYe3u6q",
+  "payment_link_url": "https://buy.stripe.com/fZudR80Ar8PJ21l1PL2gp3B"
  }
 ]
