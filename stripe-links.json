@@ -3430,5 +3430,37 @@
   "price_id": "price_1Ut6NyAKtEC5s5VgDGgRE9fS",
   "payment_link_id": "plink_1Ut6O2AKtEC5s5VgLQONvcvu",
   "payment_link_url": "https://buy.stripe.com/14A4gyfvl5DxaxRbql2gp3N"
+ },
+ {
+  "title": "Macaron Planner 2027",
+  "price": 14.99,
+  "product_id": "prod_Vv5neh64bEDkQX",
+  "price_id": "price_1UtFblAKtEC5s5VgQUYyYn8P",
+  "payment_link_id": "plink_1UtFbqAKtEC5s5VgogwjcI8x",
+  "payment_link_url": "https://buy.stripe.com/28E28q4QH1nh8pJ8e92gp3O"
+ },
+ {
+  "title": "Macaron Journal",
+  "price": 12.99,
+  "product_id": "prod_Vv5nzS6I1w1PqQ",
+  "price_id": "price_1UtFbwAKtEC5s5VgrHjik918",
+  "payment_link_id": "plink_1UtFbzAKtEC5s5VgWcpzhlgl",
+  "payment_link_url": "https://buy.stripe.com/28EeVcfvld5ZeO7bql2gp3P"
+ },
+ {
+  "title": "Macaron Planner Stickers",
+  "price": 4.99,
+  "product_id": "prod_Vv5naVmzNBIsIK",
+  "price_id": "price_1UtFc8AKtEC5s5Vgk0fUbMLl",
+  "payment_link_id": "plink_1UtFcAAKtEC5s5Vg9WEGwurF",
+  "payment_link_url": "https://buy.stripe.com/28E6oGdnd3vpaxRbql2gp3Q"
+ },
+ {
+  "title": "Girly Witch Coloring Book",
+  "price": 9.99,
+  "product_id": "prod_Vv6DVDEl6cUBNT",
+  "price_id": "price_1UtG1HAKtEC5s5VgJ5Yo6rlg",
+  "payment_link_id": "plink_1UtG1OAKtEC5s5VgbbkJDQYC",
+  "payment_link_url": "https://buy.stripe.com/dRmfZg82T1nheO7bql2gp3R"
  }
 ]
